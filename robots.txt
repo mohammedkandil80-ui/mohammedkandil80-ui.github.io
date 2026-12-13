@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://mohammedkandil80-ui.github.io/sitemap.xml
